@@ -180,6 +180,7 @@ Start your own appstore: [github.com/getumbrel/umbrel-community-app-store](https
   - JDownloader 2: Download manager for file hosts, video sites and link lists.
   - linkding: Fast, minimal bookmark manager with tags and archiving.
   - Listmonk: Newsletters and mailing lists you run yourself.
+  - Metabase: Charts and dashboards from your data, no code needed.
   - Miniflux: Minimalist, fast RSS reader with no clutter.
   - Mylar3: Comic book automation: follows series and grabs new issues.
   - Netdata: Real-time health of your Umbrel: CPU, memory, disks, network and every app.
@@ -187,6 +188,9 @@ Start your own appstore: [github.com/getumbrel/umbrel-community-app-store](https
   - openHAB: Vendor-neutral home automation that runs entirely at home.
   - RustFS: Fast S3-compatible object storage, a MinIO alternative written in Rust.
   - SiYuan: Private notes and knowledge base with blocks, links and databases.
+  - TeslaMate: Your Tesla's drives, charging and battery health, logged at home.
+  - UniFi Network: Run the controller for your Ubiquiti Wi-Fi, switches and gateways.
+  - Unmanic: Shrinks and converts your media library automatically.
 
 # App mods
 - [Use ElectrumX Electrum server instead of Electrs for better performance](mods/electrumx-instead-of-electrs.md)
