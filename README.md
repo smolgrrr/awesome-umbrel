@@ -176,8 +176,10 @@ Start your own appstore: [github.com/getumbrel/umbrel-community-app-store](https
   - ByteStash: Save, organise and share your code snippets.
   - Feishin: Beautiful music player for your Jellyfin or Navidrome library.
   - Gatus: Uptime monitor and status page for your apps and websites.
+  - Grist: Spreadsheets that work like a database, an Airtable alternative.
   - JDownloader 2: Download manager for file hosts, video sites and link lists.
   - linkding: Fast, minimal bookmark manager with tags and archiving.
+  - Listmonk: Newsletters and mailing lists you run yourself.
   - Miniflux: Minimalist, fast RSS reader with no clutter.
   - Mylar3: Comic book automation: follows series and grabs new issues.
   - Netdata: Real-time health of your Umbrel: CPU, memory, disks, network and every app.
