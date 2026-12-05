@@ -174,21 +174,26 @@ Start your own appstore: [github.com/getumbrel/umbrel-community-app-store](https
   - YAMS: Your own Netflix — movies, shows and subtitles, fully automatic.
   - Bigcapital: Accounting and inventory for small businesses.
   - ByteStash: Save, organise and share your code snippets.
+  - Cleanuparr: Clears stalled, slow and malware downloads out of Sonarr, Radarr and your torrent client.
   - Feishin: Beautiful music player for your Jellyfin or Navidrome library.
   - Gatus: Uptime monitor and status page for your apps and websites.
   - Grist: Spreadsheets that work like a database, an Airtable alternative.
   - JDownloader 2: Download manager for file hosts, video sites and link lists.
   - linkding: Fast, minimal bookmark manager with tags and archiving.
   - Listmonk: Newsletters and mailing lists you run yourself.
+  - LiteLLM: One OpenAI-compatible API for Ollama and 100+ AI providers, with per-key spending limits.
   - Metabase: Charts and dashboards from your data, no code needed.
   - Miniflux: Minimalist, fast RSS reader with no clutter.
   - Mylar3: Comic book automation: follows series and grabs new issues.
   - Netdata: Real-time health of your Umbrel: CPU, memory, disks, network and every app.
   - NZBGet: Efficient Usenet downloader that runs well on small machines.
   - openHAB: Vendor-neutral home automation that runs entirely at home.
+  - Qdrant: Vector database for AI search and RAG apps.
   - RustFS: Fast S3-compatible object storage, a MinIO alternative written in Rust.
   - SiYuan: Private notes and knowledge base with blocks, links and databases.
+  - Spliit: Split shared costs with friends and roommates, a Splitwise alternative.
   - TeslaMate: Your Tesla's drives, charging and battery health, logged at home.
+  - Traccar: Live map and trip history for your phones, cars and GPS trackers.
   - UniFi Network: Run the controller for your Ubiquiti Wi-Fi, switches and gateways.
   - Unmanic: Shrinks and converts your media library automatically.
 
