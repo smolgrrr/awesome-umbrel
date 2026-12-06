@@ -169,5 +169,8 @@ Start your own appstore: [github.com/getumbrel/umbrel-community-app-store](https
   - FileRise: A secure platform for file management.  
   - Firefox: A free and open-source web browser.
 
+- [DOSAYGO Apps](https://github.com/BrowserBox/umbrel-app-store) ![stars](https://img.shields.io/github/stars/BrowserBox/umbrel-app-store.svg?style=social)
+  - BrowserBox (BYOL): Commercial self-hosted remote browser isolation (bring your own BrowserBox license key; pinned multi-arch image).
+
 # App mods
 - [Use ElectrumX Electrum server instead of Electrs for better performance](mods/electrumx-instead-of-electrs.md)
