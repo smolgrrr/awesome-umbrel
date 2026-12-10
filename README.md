@@ -169,5 +169,8 @@ Start your own appstore: [github.com/getumbrel/umbrel-community-app-store](https
   - FileRise: A secure platform for file management.  
   - Firefox: A free and open-source web browser.
 
+- [SolidPing app store](https://github.com/fclairamb/umbrel-app-store) ![stars](https://img.shields.io/github/stars/fclairamb/umbrel-app-store.svg?style=social)
+  - SolidPing: Uptime monitoring, alerting and status pages (HTTP, TCP, DNS, SSL, ping, heartbeat and 40+ check types).
+
 # App mods
 - [Use ElectrumX Electrum server instead of Electrs for better performance](mods/electrumx-instead-of-electrs.md)
