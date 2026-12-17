@@ -169,5 +169,8 @@ Start your own appstore: [github.com/getumbrel/umbrel-community-app-store](https
   - FileRise: A secure platform for file management.  
   - Firefox: A free and open-source web browser.
 
+- [kwant](https://github.com/alexsergivan/umbrel-community-app-store) ![stars](https://img.shields.io/github/stars/alexsergivan/umbrel-community-app-store.svg?style=social)
+  - [kwant](https://github.com/alexsergivan/kwant): An open-source, self-hosted team of AI bots that share chats, hand work to each other, run on a schedule and check each other's work.
+
 # App mods
 - [Use ElectrumX Electrum server instead of Electrs for better performance](mods/electrumx-instead-of-electrs.md)
